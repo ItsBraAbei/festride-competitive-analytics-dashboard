@@ -42,7 +42,7 @@ The workbook (`Dataset.xlsx`) is structured into three sheets:
 - **`Analysis`:** Pivot tables and supporting calculations powering the dashboard.
 - **`Dashboard V1`:** The interactive executive dashboard.
 
-![Dataset Preview](./dataset_2.jpg)
+![Dataset Preview](./dataset.jpg)
 
 ---
 
